@@ -21,7 +21,7 @@ function DocsPage({ breadcrumbs = [], children }) {
         <div className="gw:md:col-span-2">
           <Sidebar
             title="Contents"
-            selectedPath={`/#${hash}`}
+            selectedPath={`${BASE_URL}#${hash}`}
             sidebarLinks={sidebarLinks}
           />
         </div>
