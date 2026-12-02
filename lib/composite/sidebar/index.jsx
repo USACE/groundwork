@@ -41,7 +41,9 @@ function renderPopoutMenu({
           href={link?.href}
           target={link?.target}
           rel={link?.rel}
-          className="gw:z-20 gw:flex gw:items-center gw:px-1"
+          className={`gw:z-20 gw:flex gw:items-center gw:px-1 ${
+            isSelected ? "gw:bg-gray-100 gw:rounded" : ""
+          }`}
         >
           {link?.text}
         </Link>
